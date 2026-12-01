@@ -1,4 +1,4 @@
-# LECOSPy context router
+# Jev context router
 
 Select relevant repository sources, preserve source authority, and carry experiment
 state across Codex sessions and HPC waits. Routing and basic terminal operation
